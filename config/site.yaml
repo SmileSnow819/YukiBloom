@@ -613,21 +613,21 @@ bgm:
         - https://music.163.com/playlist?id=13524805330
 
 christmas:
-  enabled: false # 总开关
-  # features: # 各功能独立开关
-  #   snowfall: true # 飘雪效果
-  #   christmasColorScheme: true # 圣诞配色
-  #   christmasCoverDecoration: true # 封面装饰
-  #   christmasHat: true # 头像圣诞帽
-  #   readingTimeSnow: true # 阅读时间雪花图标
-  # snowfall: # 飘雪参数配置
-  #   speed: 0.5 # 下落速度 (0-1)
-  #   intensity: 0.7 # 雪花密度 (0-1)
-  #   mobileIntensity: 0.4 # 移动端密度（建议较低）
-  #   maxLayers: 6 # 最大层数
-  #   maxIterations: 8 # 最大迭代次数
-  #   mobileMaxLayers: 4 # 移动端最大层数
-  #   mobileMaxIterations: 6 # 移动端最大迭代次数
+  enabled: true # 总开关
+  features: # 各功能独立开关
+    snowfall: true # 飘雪效果
+    christmasColorScheme: true # 圣诞配色
+    christmasCoverDecoration: true # 封面装饰
+    christmasHat: true # 头像圣诞帽
+    readingTimeSnow: true # 阅读时间雪花图标
+  snowfall: # 飘雪参数配置
+    speed: 0.5 # 下落速度 (0-1)
+    intensity: 0.7 # 雪花密度 (0-1)
+    mobileIntensity: 0.4 # 移动端密度（建议较低）
+    maxLayers: 6 # 最大层数
+    maxIterations: 8 # 最大迭代次数
+    mobileMaxLayers: 4 # 移动端最大层数
+    mobileMaxIterations: 6 # 移动端最大迭代次数
 
 # =============================================================================
 # Bangumi (Media Tracking)
