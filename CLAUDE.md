@@ -47,7 +47,7 @@ astro-koharu is an Astro-based blog rebuilt from Hexo, inspired by the Shoka the
 - **Keep CLAUDE.md updated**: Ask to update when making architectural changes
 - **Run lint before completion**: `pnpm lint:fix` must pass before completing tasks
 - **Check for dead code**: Run `pnpm knip` periodically
-- **Build cache**: `.cache/og-data.json` is intentionally committed to Git for build acceleration (OG metadata cache for link embeds). Do NOT add it to `.gitignore`. Other files under `.cache/` (transformers models, summaries-cache) are already ignored.
+- **Build cache**: `.cache/og-data.json` is intentionally committed to Git for build acceleration (OG metadata cache for link embeds). Do NOT add it to `.gitignore`.
 
 ## Development Commands
 
@@ -65,18 +65,8 @@ pnpm lint             # Run Biome linter and formatter
 pnpm lint:fix         # Auto-fix linting issues
 pnpm knip             # Find unused files/dependencies
 
-# Koharu CLI (Interactive TUI)
-pnpm koharu              # Interactive menu
-pnpm koharu backup       # Backup blog content and config (--full for complete backup)
-pnpm koharu restore      # Restore from backup (--latest, --dry-run, --force)
-pnpm koharu update       # Update theme from upstream (--check, --skip-backup, --force, --rebase, --clean)
-pnpm koharu generate     # Generate content assets (interactive menu)
-pnpm koharu generate lqips        # Generate LQIP image placeholders
-pnpm koharu generate similarities # Generate semantic similarity vectors
-pnpm koharu generate summaries    # Generate AI summaries (--model, --force)
-pnpm koharu generate all          # Generate all content assets
-pnpm koharu clean        # Clean old backups (--keep N to retain N most recent)
-pnpm koharu list         # List all backups
+# Content Assets
+pnpm generate:lqips   # Generate LQIP image placeholders for local images under public/img/
 ```
 
 **Note on Configuration Changes:** After modifying `config/site.yaml`, restart the dev server or rebuild. The YAML configuration is cached during build for performance.

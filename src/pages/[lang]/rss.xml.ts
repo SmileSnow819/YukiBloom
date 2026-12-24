@@ -4,8 +4,8 @@ import { getCategoryArr, getPostSlug, getSortedPosts } from '@lib/content';
 import { encodeSlug } from '@lib/route';
 import { buildRssItemFields } from '@lib/rss-utils';
 import type { APIContext } from 'astro';
-import type { BlogPost } from 'types/blog';
 import { defaultLocale, getHtmlLang, localeList, localizedPath } from '@/i18n';
+import type { BlogPost } from '@/types/blog';
 
 export function getStaticPaths() {
   return localeList.filter((l) => l !== defaultLocale).map((lang) => ({ params: { lang } }));

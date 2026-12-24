@@ -1,9 +1,8 @@
 ---
-import { getSortedPosts } from '@lib/content';
-import { getRelatedPosts, hasSimilarityData } from '@lib/content/similarities';
+import { getCategoryArr, getSortedPosts } from '@lib/content';
 import { toPostRefWithCategory } from '@lib/content/transforms';
-import type { BlogPost } from 'types/blog';
 import { getLocaleFromUrl } from '@/i18n';
+import type { BlogPost } from '@/types/blog';
 import PostFooterLists from './PostFooterLists';
 import RandomPostList from './RandomPostList';
 import RelatedPostList from './RelatedPostList';
@@ -14,9 +13,6 @@ interface Props {
 
 const { post } = Astro.props;
 const locale = getLocaleFromUrl(Astro.url.pathname);
-
-// Check if similarity data is available
-const hasData = hasSimilarityData();
 
 // Get all posts
 const allPosts = await getSortedPosts(locale);
@@ -33,8 +29,22 @@ const allPostItems = allPosts.map(toPostRefWithCategory);
 const leftPool = totalPosts <= 10 ? allPostItems : allPostItems.slice(0, Math.floor(totalPosts / 2));
 const rightPool = totalPosts <= 10 ? allPostItems : allPostItems.slice(Math.floor(totalPosts / 2));
 
-// Get related posts if current post is provided and similarity data exists
-const relatedPosts = hasData && post ? getRelatedPosts(post, allPosts, 5).map(toPostRefWithCategory) : [];
+// Rank related posts by shared tags and categories
+const currentTags = new Set(post?.data.tags ?? []);
+const currentCategories = new Set(getCategoryArr(post?.data.categories?.[0]));
+const relatedPosts = post
+  ? allPosts
+      .filter((item) => item.id !== post.id)
+      .map((item) => {
+        const sharedTags = (item.data.tags ?? []).filter((tag) => currentTags.has(tag)).length;
+        const sharedCategories = getCategoryArr(item.data.categories?.[0]).filter((cat) => currentCategories.has(cat)).length;
+        return { item, score: sharedTags * 2 + sharedCategories };
+      })
+      .filter(({ score }) => score > 0)
+      .sort((a, b) => b.score - a.score || b.item.data.date.getTime() - a.item.data.date.getTime())
+      .slice(0, 5)
+      .map(({ item }) => toPostRefWithCategory(item))
+  : [];
 ---
 
 <div class="tablet:grid-cols-1 grid grid-cols-2 gap-4 px-10 md:px-6">
@@ -43,7 +53,7 @@ const relatedPosts = hasData && post ? getRelatedPosts(post, allPosts, 5).map(to
   ) : (
     <>
       <RandomPostList client:only="react" postsPool={leftPool} count={leftCount} locale={locale} />
-      {(hasData || totalPosts <= 10) && <RelatedPostList client:only="react" posts={relatedPosts} fallbackPool={rightPool} fallbackCount={rightCount} startIndex={leftCount + 1} locale={locale} />}
+      <RelatedPostList client:only="react" posts={relatedPosts} fallbackPool={rightPool} fallbackCount={rightCount} startIndex={leftCount + 1} locale={locale} />
     </>
   )}
 </div>

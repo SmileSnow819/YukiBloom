@@ -16,7 +16,6 @@ import {
   getPostDescription,
   getPostLocale,
   getPostSlug,
-  getPostSummary,
   getSortedPosts,
   translateCategoryName,
 } from '@lib/content';
@@ -25,7 +24,6 @@ import { encodeSlug } from '@lib/route';
 import { getOgImageUrl } from '@lib/seo/og-image';
 import { Icon } from 'astro-icon/components';
 import { Comment } from '@/components/comment';
-import EditButton from '@/components/EditButton';
 import { defaultLocale, getLocaleFromUrl, getLocaleLabel, localizedPath, t } from '@/i18n';
 import { extractTextFromMarkdown } from '@/lib/sanitize';
 
@@ -124,7 +122,6 @@ const breadcrumbJsonLd = {
 };
 
 // 确定显示的摘要内容和来源类型
-const postSlug = getPostSlug(post);
 let summaryText: string | null = null;
 let summarySource: SummarySource | null = null;
 
@@ -133,16 +130,9 @@ if (post.data.description) {
   summaryText = post.data.description;
   summarySource = 'description';
 } else {
-  // 尝试获取 AI 摘要
-  const aiSummary = getPostSummary(postSlug);
-  if (aiSummary) {
-    summaryText = aiSummary;
-    summarySource = 'ai';
-  } else {
-    // 降级到自动提取
-    summaryText = extractTextFromMarkdown(post.body, 200);
-    summarySource = 'auto';
-  }
+  // 降级到自动提取
+  summaryText = extractTextFromMarkdown(post.body, 200);
+  summarySource = 'auto';
 }
 ---
 
@@ -186,7 +176,6 @@ if (post.data.description) {
             ))
           }
         </div>
-        {import.meta.env.DEV && <EditButton client:only="react" postId={postId} />}
       </nav>
       {isFallback && (
         <div class="flex items-center gap-2 rounded-lg border border-amber-500/20 bg-amber-500/10 px-4 py-3 text-sm text-amber-700 dark:text-amber-400">

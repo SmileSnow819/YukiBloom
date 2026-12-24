@@ -1,6 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { parseDateInSiteTimezone, reinterpretUtcAsTimezone } from '@lib/date';
-import type { BlogSchema, BlogSchemaInput } from 'types/blog';
+import type { BlogSchema, BlogSchemaInput } from '@/types/blog';
 
 /**
  * Custom date schema that parses date strings in the site's configured timezone.

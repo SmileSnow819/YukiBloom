@@ -5,8 +5,8 @@
  * locale-aware filtering with fallback support.
  */
 
-import type { BlogPost } from 'types/blog';
 import { allKnownLocales, defaultLocale } from '@/i18n/config';
+import type { BlogPost } from '@/types/blog';
 
 export interface SlugLocaleInfo {
   /** Detected locale code (e.g., 'en') or defaultLocale if none found */

@@ -5,8 +5,8 @@ import { getCategoryArr, getPostSlug, getSortedPosts } from '@lib/content';
 import { encodeSlug } from '@lib/route';
 import { buildRssItemFields } from '@lib/rss-utils';
 import type { APIContext } from 'astro';
-import type { BlogPost } from 'types/blog';
 import { defaultLocale } from '@/i18n';
+import type { BlogPost } from '@/types/blog';
 
 export async function GET(context: APIContext) {
   const posts = await getSortedPosts(defaultLocale);

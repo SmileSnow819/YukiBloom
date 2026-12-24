@@ -14,9 +14,9 @@ set -euo pipefail
 
 # Reminder for content generation
 echo "================================================"
-echo "  Reminder: If you added new content, consider running first:"
-echo "    pnpm koharu generate all"
-echo "  to update LQIP, similarity vectors, and AI summaries."
+echo "  Reminder: If you added new local images, consider running first:"
+echo "    pnpm generate:lqips"
+echo "  to update LQIP placeholders."
 echo "================================================"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
