@@ -1,6 +1,6 @@
 # YukiBloom（Yukiの小窝）
 
-基于 [Astro](https://astro.build/) 与 [astro-koharu](https://github.com/cosZone/astro-koharu) 定制的个人静态博客（SSG），线上地址：[https://yuki-bloom.vercel.app/](https://yuki-bloom.vercel.app/)。
+基于 [Astro](https://astro.build/) 与 [astro-koharu](https://github.com/cosZone/astro-koharu) 定制的个人静态博客（SSG），线上地址：[https://yukibloom.app/](https://yukibloom.app/)。
 
 ## 技术栈
 
