@@ -16,7 +16,6 @@
     "lint-md": "lint-md ./src/content/**/*.{md,mdx}",
     "lint-md:fix": "lint-md ./src/content/**/*.{md,mdx} --fix",
     "lint-staged": "lint-staged",
-    "change": "git cliff --bump -o CHANGELOG.md",
     "prepare": "husky",
     "knip": "knip",
     "docker:up": "docker compose --env-file ./.env -f docker/docker-compose.yml up -d --build",
