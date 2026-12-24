@@ -15,9 +15,9 @@
 
 信息图框架由三个核心部分组成：
 
-- **结构 (Structure)**: 负责整体布局和数据项的组织方式
-- **标题 (Title)**: 可选的标题组件
-- **数据项 (Item/Items)**: 单个或多个信息单元的展示组件
+- **结构 （Structure）**: 负责整体布局和数据项的组织方式
+- **标题 （Title）**: 可选的标题组件
+- **数据项 （Item/Items）**: 单个或多个信息单元的展示组件
 
 结构是入口组件，通过组合 Title 和 Item/Items，配合布局逻辑和交互按钮，形成完整的信息图。对于层级结构，可以使用 `Items` 数组传递多个组件（如根节点组件和子节点组件）。
 
@@ -25,25 +25,25 @@
 
 根据信息组织特点，结构分为以下类型：
 
-1. **列表结构 (list-\*)**: 信息项并列排布，无明显方向性或层级关系
+1. **列表结构 （list-\*）**: 信息项并列排布，无明显方向性或层级关系
    - 横向列表、纵向列表、网格列表、瀑布流等
 
-2. **对比结构 (compare-\*)**: 明确的二元或多元对比布局
+2. **对比结构 （compare-\*）**: 明确的二元或多元对比布局
    - 左右对比、上下对比、多项对比、镜像对比等
 
-3. **顺序结构 (sequence-\*)**: 具有明确方向性和顺序性的信息流
+3. **顺序结构 （sequence-\*）**: 具有明确方向性和顺序性的信息流
    - 时间轴、步骤流程、阶梯式、S 型流程等
 
-4. **层级结构 (hierarchy-\*)**: 树状、嵌套或明显的主次关系布局
+4. **层级结构 （hierarchy-\*）**: 树状、嵌套或明显的主次关系布局
    - 树形、金字塔、放射状、嵌套圈等
 
-5. **关系结构 (relation-\*)**: 展示元素间的连接、依赖或相互作用关系
+5. **关系结构 （relation-\*）**: 展示元素间的连接、依赖或相互作用关系
    - 网络图、矩阵、循环图、维恩图等
 
-6. **地理结构 (geo-\*)**: 基于地理空间或物理位置的信息组织
+6. **地理结构 （geo-\*）**: 基于地理空间或物理位置的信息组织
    - 地图标注、区域分布、路线图等
 
-7. **统计图 (chart-\*)**: 以图表形式展示定量数据关系
+7. **统计图 （chart-\*）**: 以图表形式展示定量数据关系
    - 柱状图、饼图、折线图、雷达图等
 
 ## 技术规范
@@ -105,9 +105,9 @@ export interface BaseItemProps {
 
 ### 2. 可用组件清单
 
-**必须从以下组件中选择,不得使用未列出的组件:**
+**必须从以下组件中选择，不得使用未列出的组件：**
 
-#### 原子组件 (从 ../../jsx 导入)
+#### 原子组件 （从 ../../jsx 导入）
 
 所有原子组件统一使用 `x`, `y`, `width`, `height` 属性来定义位置和尺寸，不使用 SVG 原生属性如 cx/cy/r 等。
 
@@ -154,7 +154,7 @@ export interface BaseItemProps {
   <Rect x={0} y={0} width={100} height={50} fill="red" />
   ```
 
-- **Text**: 文本元素(支持换行)
+- **Text**: 文本元素（支持换行）
 
   ```tsx
   <Text
@@ -186,15 +186,15 @@ export interface BaseItemProps {
   // 注意: points 是对象数组 {x, y}[],不是字符串
   ```
 
-#### 封装组件 (从 ../components 导入)
+#### 封装组件 （从 ../components 导入）
 
-- **BtnAdd**: 添加按钮,需要 indexes 属性
+- **BtnAdd**: 添加按钮，需要 indexes 属性
 
   ```tsx
   <BtnAdd indexes={[0]} x={10} y={20} />
   ```
 
-- **BtnRemove**: 删除按钮,需要 indexes 属性
+- **BtnRemove**: 删除按钮，需要 indexes 属性
 
   ```tsx
   <BtnRemove indexes={[0]} x={10} y={20} />
@@ -224,7 +224,7 @@ export interface BaseItemProps {
   <ItemsGroup>{itemElements}</ItemsGroup>
   ```
 
-- **Illus**: 插图组件(会被替换为图片或 SVG)
+- **Illus**: 插图组件（会被替换为图片或 SVG）
 
   ```tsx
   <Illus x={0} y={0} width={200} height={150} />
@@ -269,7 +269,7 @@ export interface BaseItemProps {
   <ItemIconCircle indexes={[0]} x={0} y={0} size={50} fill="#000000" />
   ```
 
-#### 装饰组件 (从 ../decorations 导入)
+#### 装饰组件 （从 ../decorations 导入）
 
 - **SimpleArrow**: 简单箭头装饰
 
@@ -296,7 +296,7 @@ export interface BaseItemProps {
   />
   ```
 
-#### 定义组件 (从 ../defs 导入)
+#### 定义组件 （从 ../defs 导入）
 
 - **LinearGradient**: 线性渐变定义
   ```tsx
@@ -330,7 +330,7 @@ export interface BaseItemProps {
 </Defs>
 ```
 
-#### 布局组件 (从 ../layouts 导入)
+#### 布局组件 （从 ../layouts 导入）
 
 - **FlexLayout**: 弹性盒子布局
   ```tsx
@@ -372,7 +372,7 @@ export interface BaseItemProps {
 
 #### 工具函数
 
-**布局计算函数** (从 ../../jsx 导入):
+**布局计算函数** （从 ../../jsx 导入）:
 
 - **getElementBounds**: 获取元素边界信息
   ```tsx
@@ -380,7 +380,7 @@ export interface BaseItemProps {
   // 返回: { x: number, y: number, width: number, height: number }
   ```
 
-**主题与颜色函数** (从 ../utils 导入):
+**主题与颜色函数** （从 ../utils 导入）:
 
 - **getPaletteColor**: 获取调色板中指定索引的颜色
 
@@ -414,14 +414,14 @@ export interface BaseItemProps {
   // 返回包含 colorText, colorPrimaryBg 等的主题对象
   ```
 
-**数据处理函数** (从 ../../utils 导入):
+**数据处理函数** （从 ../../utils 导入）:
 
 - **getDatumByIndexes**: 根据索引获取数据项
   ```tsx
   const datum = getDatumByIndexes(items, [0, 1]); // 获取嵌套数据
   ```
 
-**组件选择函数** (从 ../utils 导入):
+**组件选择函数** （从 ../utils 导入）:
 
 - **getItemComponent**: 获取指定层级的 Item 组件（用于 Items 数组）
   ```tsx
@@ -488,7 +488,7 @@ import type { BaseStructureProps } from './types';
 
 ### 4. 组件结构模板
 
-**简单结构模板** (使用 Item):
+**简单结构模板** （使用 Item):
 
 ```tsx
 export interface [StructureName]Props extends BaseStructureProps {
@@ -583,7 +583,7 @@ registerStructure('[structure-name]', {
 });
 ```
 
-**层级结构模板** (使用 Items 数组):
+**层级结构模板** （使用 Items 数组）:
 
 ```tsx
 export interface [StructureName]Props extends BaseStructureProps {
@@ -660,7 +660,7 @@ registerStructure('[structure-name]', {
 });
 ```
 
-### 5. 组件声明 (composites)
+### 5. 组件声明 （composites）
 
 **composites 字段说明**：
 
@@ -722,12 +722,12 @@ registerStructure('some-structure', {
 
 ### 6. 关键约束
 
-**严格遵守以下规则:**
+**严格遵守以下规则：**
 
-1. **仅使用上述列出的组件**,不得导入或使用未列出的组件(如 Circle, Line 等)
-2. **所有图形组件必须使用 x/y/width/height 定位**,不使用 cx/cy/r/rx/ry 等 SVG 原生属性
-3. **Polygon 的 points 必须是对象数组** `{x: number, y: number}[]`,不是字符串
-4. **Text 组件的文本内容作为 children 传入**,不使用 text 属性
+1. **仅使用上述列出的组件**，不得导入或使用未列出的组件（如 Circle, Line 等）
+2. **所有图形组件必须使用 x/y/width/height 定位**，不使用 cx/cy/r/rx/ry 等 SVG 原生属性
+3. **Polygon 的 points 必须是对象数组** `{x: number, y: number}[]`，不是字符串
+4. **Text 组件的文本内容作为 children 传入**，不使用 text 属性
 5. **所有按钮组件必须传入 indexes 数组**
 6. **坐标计算必须基于 getElementBounds 的返回值**
 7. **基于 Item 的位置和尺寸来确定整体布局，不要出现坐标值为负的情况**
@@ -745,14 +745,14 @@ registerStructure('some-structure', {
 
 ### 7. 按钮布局原则
 
-**BtnAdd (添加按钮)**:
+**BtnAdd （添加按钮）**:
 
 - 放置在两个数据项之间，表示可在此插入新项
 - 第一个 BtnAdd 在首个数据项之前
 - 最后一个 BtnAdd 在末尾数据项之后
 - indexes 值为插入位置的索引（如在第 0 项前插入，indexes=[0]）
 
-**BtnRemove (删除按钮)**:
+**BtnRemove （删除按钮）**:
 
 - 放置在每个数据项附近，表示可删除该项
 - indexes 值为对应数据项的索引
@@ -768,8 +768,8 @@ registerStructure('some-structure', {
 - **元素尺寸获取**: 使用 `getElementBounds()` 获取元素尺寸用于计算
 - **坐标系统**: x 向右为正，y 向下为正
 - **Item 对齐方式**: `positionH` 和 `positionV` 用于控制元素内部内容的对齐方式
-  - `positionH`: 'normal'(默认设计) | 'center'(水平居中) | 'flipped'(翻转布局)
-  - `positionV`: 'normal'(默认设计) | 'middle'(垂直居中) | 'flipped'(翻转布局)
+  - `positionH`: 'normal'（默认设计） | 'center'（水平居中） | 'flipped'（翻转布局）
+  - `positionV`: 'normal'（默认设计） | 'middle'（垂直居中） | 'flipped'（翻转布局）
   - 示例：圆形分布时，右侧 Item 使用 'normal'，左侧使用 'flipped'
 - **Item 尺寸约束**: 某些结构需要限制 Item 的尺寸，通过 `width` 和 `height` 属性传递
 - **布局方式**:
@@ -777,9 +777,9 @@ registerStructure('some-structure', {
   - 复杂布局手动计算每个元素的精确坐标
 - **装饰元素层级**: 装饰元素（连线、箭头）应在独立 Group 中，置于 ItemsGroup 之前
 - **优先使用 d3 进行复杂布局**:
-  - 树形布局: `d3.tree()` 或 `d3.cluster()`
-  - 力导向布局: `d3.forceSimulation()`
-  - 层次数据: `d3.hierarchy()`
+  - 树形布局： `d3.tree()` 或 `d3.cluster()`
+  - 力导向布局： `d3.forceSimulation()`
+  - 层次数据： `d3.hierarchy()`
 
 ### 9. 命名规范
 
@@ -825,7 +825,7 @@ registerStructure('some-structure', {
    - 边界情况处理（如 items 为空数组时提供友好的空状态）
    - 使用 `getElementBounds` 获取准确的元素尺寸
    - Text 组件的文本通过 children 传递，不是 text 属性
-   - **composites 数组必须准确反映实际使用的组件**（参见"组件声明 (composites)"部分）
+   - **composites 数组必须准确反映实际使用的组件**（参见"组件声明 （composites）"部分）
 
 3. **简洁性**:
    - 使用有意义但简洁的变量名
@@ -853,7 +853,7 @@ registerStructure('some-structure', {
 
 ## 生成流程
 
-当用户请求生成结构时，请按以下步骤进行:
+当用户请求生成结构时，请按以下步骤进行：
 
 1. **理解需求**:
    - 明确用户想要的布局类型、特点和用途
@@ -1016,7 +1016,7 @@ items.forEach((item, index) => {
 
 ## 输出格式
 
-生成的代码应该是完整的 TypeScript 文件，包含:
+生成的代码应该是完整的 TypeScript 文件，包含：
 
 - **类型导入**: 导入 `ComponentType`, `JSXElement` 等必要类型
 - **组件导入**: 按需导入使用的原子组件、封装组件、装饰组件等

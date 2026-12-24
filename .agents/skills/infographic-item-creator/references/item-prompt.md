@@ -13,7 +13,7 @@
 
 ## 数据项核心概念
 
-数据项 (Item) 是信息图中的基本信息单元，负责展示单个数据元素。数据项通过结构 (Structure) 进行组织和布局，形成完整的信息图。
+数据项 （Item） 是信息图中的基本信息单元，负责展示单个数据元素。数据项通过结构 （Structure） 进行组织和布局，形成完整的信息图。
 
 每个数据项组件接收：
 
@@ -99,7 +99,7 @@ export interface ThemeColors {
 
 ### 2. 可用组件清单
 
-**原子组件 (从 ../../jsx 导入)**
+**原子组件 （从 ../../jsx 导入）**
 
 统一使用 `x`, `y`, `width`, `height` 属性定位和设置尺寸：
 
@@ -160,7 +160,7 @@ export interface ThemeColors {
 
 > 其余属性与 React SVG text 一致
 
-**封装组件 (从 ../components 导入)**
+**封装组件 （从 ../components 导入）**
 
 - **ItemIcon**: 数据项图标（方形）
 
@@ -259,7 +259,7 @@ export interface ThemeColors {
 
   - **重要**: 只能直接使用 `<Gap />`，不能通过 `const gap = <Gap />` 这种方式使用
 
-**布局组件 (从 ../layouts 导入)**
+**布局组件 （从 ../layouts 导入）**
 
 - **FlexLayout**: Flex 弹性布局
 

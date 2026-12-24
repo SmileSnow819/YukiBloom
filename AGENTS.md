@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to AI coding agents working with code in this repository.
 
 ## Project Overview
 
@@ -43,15 +43,14 @@ astro-koharu is an Astro-based blog rebuilt from Hexo, inspired by the Shoka the
 
 ## IMPORTANT Guidelines
 
-- **Documentation lookup**: Use Context7 MCP server or WebSearch for official docs
-- **Keep CLAUDE.md updated**: Ask to update when making architectural changes
+- **Documentation lookup**: Consult official framework documentation when APIs or behavior are uncertain
+- **Keep AGENTS.md updated** when changing architectural conventions
 - **Run lint before completion**: `pnpm lint:fix` must pass before completing tasks
 - **Check for dead code**: Run `pnpm knip` periodically
-- **Build cache**: `.cache/og-data.json` is intentionally committed to Git for build acceleration (OG metadata cache for link embeds). Do NOT add it to `.gitignore`.
 
 ## Development Commands
 
-Package manager: **pnpm** (`pnpm@9.15.1`)
+Package manager: **pnpm** (follow the repository lockfile)
 
 ```bash
 # Development
@@ -375,3 +374,7 @@ Keep business logic pure, framework calls at boundaries.
 - Reusable hooks: `src/hooks/`
 - Animation presets: `src/constants/anim/`
 - Site configuration: `src/constants/site-config.ts`
+
+## Project Skills
+
+Project skills live in `.agents/skills/`. Read the relevant `SKILL.md` when writing blog posts or AntV infographics.
