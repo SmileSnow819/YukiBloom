@@ -2,7 +2,7 @@
 title: 字节跳动面经
 link: zi-jie-tiao-dong-mian-jing
 date: 2026-02-09 19:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 字节跳动前端一面面经，考察图片懒加载、多行溢出、跨域、闭包、防抖节流、事件循环、Vue/React 差异等，手撕版本号排序。
 tags:
   - 字节跳动

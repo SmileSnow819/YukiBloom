@@ -2,7 +2,7 @@
 title: 哔哩哔哩大会员面经
 date: 2026-06-22 15:00:00
 link: bi-li-bi-li-da-hui-yuan-mian-jing
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 哔哩哔哩大会员前端一面面经，重点复盘 Schema 驱动表单联动、React 低代码表单局部更新、跨域 iframe 与多 Tab 通信、首屏性能优化以及倒计时 Hook。
 tags:
   - 哔哩哔哩
@@ -121,7 +121,7 @@ createForm({
 
 以 react-hook-form 为代表的方案会尽量让输入框成为非受控组件。用户打字时，浏览器原生维护 DOM 输入状态，React 不为每次字符输入都 `setState`。
 
-只有在提交、校验、`watch` 某个字段，或某个字段明确参与实时联动时，才精准读取和更新局部状态。这能把普通输入的 React 渲染次数从 O(n) 降到接近 0。
+只有在提交、校验、`watch` 某个字段，或某个字段明确参与实时联动时，才精准读取和更新局部状态。这能把普通输入的 React 渲染次数从 O（n） 降到接近 0。
 
 #### 策略三：Proxy 响应式拦截
 

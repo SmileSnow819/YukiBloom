@@ -12,7 +12,7 @@ tags:
   - 安全
 categories:
   - 笔记
-cover: /img/cover/note3.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/note3.webp
 ---
 
 ## 模块一：iframe 跨域预览与微前端管控体系

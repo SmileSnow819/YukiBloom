@@ -2,7 +2,7 @@
 title: 蔚来面经
 date: 2026-07-22 11:00:00
 link: wei-lai-mian-jing
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 蔚来前端一面面经，主要考察项目部署与协作、事件循环、动态路由、权限菜单与路由守卫、低代码拖拽平台、Vue 通信和状态管理，以及 SSR 选型原因。
 tags:
   - 蔚来

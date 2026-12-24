@@ -2,7 +2,7 @@
 title: 有赞面经
 link: you-zan-mian-jing
 date: 2026-03-06 14:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 有赞前端一面面经，围绕 AI Agent、MCP 自动生成组件文档、data-agent 运行过程等 AI Coding 方向深度展开。
 tags:
   - 有赞

@@ -4,7 +4,7 @@ link: proto-unified-npm-global-directory
 catalog: true
 date: 2026-12-11 14:46:40
 description: 使用 proto 替代 nvm 统一管理 Node / npm / pnpm / bun 版本，并将 npm 全局安装目录固定到 ~/.npm-global，彻底解决切换 Node 版本后全局 CLI 消失的问题。
-cover: /img/cover/blog12.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog12.webp
 tags:
   - Node.js
   - proto

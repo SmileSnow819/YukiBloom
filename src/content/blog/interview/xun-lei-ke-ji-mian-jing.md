@@ -2,7 +2,7 @@
 title: 迅雷科技面经
 link: xun-lei-ke-ji-mian-jing
 date: 2025-12-09 19:30:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 迅雷科技前端一面面经，主要考察原生 JS 操作 DOM，包括 CSS 选择器获取元素、获取页面所有图片等内容。
 tags:
   - 迅雷科技

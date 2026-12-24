@@ -2,7 +2,7 @@
 title: 百度面经
 link: bai-du-mian-jing
 date: 2026-02-28 19:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 百度前端一面面经，考察代码输出题、BFC、事件循环、浏览器 URL 过程、回流重绘、闭包、pnpm 幻影依赖，手撕反转链表。
 tags:
   - 百度

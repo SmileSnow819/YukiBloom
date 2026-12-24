@@ -12,7 +12,7 @@ tags:
   - TypeScript
 categories:
   - 笔记
-cover: /img/cover/note7.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/note7.webp
 ---
 
 ## 行为型模式到底在解决什么？
@@ -21,7 +21,7 @@ cover: /img/cover/note7.webp
 
 它的本质是：**把变化的行为从业务代码里抽出来**，让流程不再被一堆 `if / else` 驱动，而是被更清晰、更可替换的规则驱动。
 
-**一句话总结** :把“谁来驱动流程 / 谁来响应变化”这件事，从业务里抽出来。
+**一句话总结** ：把“谁来驱动流程 / 谁来响应变化”这件事，从业务里抽出来。
 
 ---
 

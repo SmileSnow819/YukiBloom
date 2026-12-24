@@ -2,7 +2,7 @@
 title: 2027 秋招｜快手 AI 全栈二面面经
 date: 2026-09-17 16:00:00
 link: kuai-shou-ai-quan-zhan-er-mian
-cover: /img/cover/blog9.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog9.webp
 description: 快手 AI 全栈二面面经，重点围绕 AI Agent 效能平台、AI 代码生成率、全链路 AI 研发、Data Agent 会话隔离、Codebase Index 评测和全栈工程师能力展开。
 tags:
   - 快手

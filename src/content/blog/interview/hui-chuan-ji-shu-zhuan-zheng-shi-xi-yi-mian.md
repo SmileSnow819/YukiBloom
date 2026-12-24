@@ -2,7 +2,7 @@
 title: 汇川技术转正实习一面面经
 date: 2026-09-18 14:30:00
 link: hui-chuan-ji-shu-zhuan-zheng-shi-xi-yi-mian
-cover: /img/cover/blog8.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog8.webp
 description: 汇川技术转正实习一面面经，重点围绕 Data Agent 开源项目、代码索引、AI 上下文治理、Agent 原理、SSE 会话管理以及前端基础展开。
 tags:
   - 汇川技术

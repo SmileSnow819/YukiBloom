@@ -11,7 +11,7 @@ tags:
   - env
 categories:
   - 转载
-cover: /img/cover/tools.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/tools.webp
 ---
 
 > 转载整理说明：本文整理自知乎文章 [Codex 每次启动都卡在 Reconnecting｜正在重新连接 5/5？](https://zhuanlan.zhihu.com/p/2042568458395726918)，仅保留 `.env` 代理配置这一种方法，方便快速排查 Codex Desktop 一直 `Reconnecting` 的问题。

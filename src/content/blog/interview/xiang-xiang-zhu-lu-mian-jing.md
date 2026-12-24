@@ -2,7 +2,7 @@
 title: 想象着陆面经
 date: 2026-09-16 17:00:00
 link: xiang-xiang-zhu-lu-chu-mian-mian-jing
-cover: /img/cover/blog10.png
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog10.webp
 description: 想象着陆面经，重点围绕 Data Agent 开源项目、AI Agent 效能分析平台、AI 辅助开发、项目推进、优先级判断以及 Vue、React 和前端工程基础展开。
 tags:
   - 想象着陆

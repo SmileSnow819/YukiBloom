@@ -2,7 +2,7 @@
 title: 2027 秋招｜快手 AI 全栈一面面经
 date: 2026-09-10 19:00:00
 link: kuai-shou-ai-quan-zhan-yi-mian
-cover: /img/cover/blog7.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog7.webp
 description: 快手 AI 全栈一面真实提问清单，重点围绕 Agent 项目、Token 与上下文质量、AI 研发效能、SDD、跨仓库协作、Node 与 Java 后端协作以及 AI 全栈岗位认知展开。
 tags:
   - 快手

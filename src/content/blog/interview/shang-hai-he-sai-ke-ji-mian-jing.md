@@ -2,7 +2,7 @@
 title: 上海禾赛科技面经
 link: shang-hai-he-sai-ke-ji-mian-jing
 date: 2026-02-25 19:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 上海禾赛科技前端一面面经，考察 JS 数据类型、堆栈内存、跨域方案、数组去重、SSR/CSR/SSG 适用场景、Vue3 性能提升等。
 tags:
   - 上海禾赛科技

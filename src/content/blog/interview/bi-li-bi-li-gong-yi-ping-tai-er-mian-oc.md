@@ -2,7 +2,7 @@
 title: 哔哩哔哩公益平台二面 OC
 date: 2026-08-11 17:00:00
 link: bi-li-bi-li-gong-yi-ping-tai-er-mian-oc
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 哔哩哔哩公益平台二面 OC 面经，重点围绕组件库 Skill、Skill 与 RAG 对比、README 维护、SDD AI 研发链路、Figma 与本地组件库比对、跨仓库上下文治理展开。
 tags:
   - 哔哩哔哩

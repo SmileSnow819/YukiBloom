@@ -2,7 +2,7 @@
 title: 极智科实习面经
 date: 2026-09-02 20:00:00
 link: ji-zhi-ke-mian-jing
-cover: /img/cover/blog10.png
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog10.webp
 description: 极智科实习面经，重点围绕 Data Builder、Data Agent 多任务并发、大规模日志渲染、代码索引、Next 迁移、双层上下文治理和 Schema 驱动低代码展开。
 tags:
   - 极智科

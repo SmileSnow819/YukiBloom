@@ -12,7 +12,7 @@ tags:
   - TypeScript
 categories:
   - 笔记
-cover: /img/cover/note5.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/note5.webp
 ---
 
 ## 创建型模式到底在解决什么？
@@ -21,7 +21,7 @@ cover: /img/cover/note5.webp
 
 如果你到处都是 `new Xxx()`，对象的创建方式、参数变化、依赖顺序一改，整个项目都会跟着震动。创建型模式本质上就是在降低这种“创建方式变化”带来的耦合。
 
-**一句话总结** :把“怎么创建对象”这件事，和“怎么使用对象”分开。
+**一句话总结** ：把“怎么创建对象”这件事，和“怎么使用对象”分开。
 
 ---
 
@@ -345,7 +345,7 @@ export class UserService {
 }
 ```
 
-_(注：上面这种写法，导致 `UserService`、`AuthService` 和 `StorageService` 三者这辈子彻底焊死了。这会带来无尽的折磨，比如你要给 `UserService` 写隔离单元测试时，它会一路顺藤摸瓜去读真实的缓存 API，直接引发环境报错；一旦 `StorageService` 构造函数需要加一个配置参数，你要去所有 `new StorageService` 的上游文件里挨个改代码！)_
+_（注：上面这种写法，导致 `UserService`、`AuthService` 和 `StorageService` 三者这辈子彻底焊死了。这会带来无尽的折磨，比如你要给 `UserService` 写隔离单元测试时，它会一路顺藤摸瓜去读真实的缓存 API，直接引发环境报错；一旦 `StorageService` 构造函数需要加一个配置参数，你要去所有 `new StorageService` 的上游文件里挨个改代码！)_
 
 ### 终极解决思路：IoC 容器统一做这层“中间商”
 
@@ -424,7 +424,7 @@ const user = container.get("User");
 // 管家收到：发车！内部自动执行了 get('Auth') -> get('Storage') 帮你 new 到底！
 ```
 
-_(注：真实的 InversifyJS 或 Angular 容器比这更强大，它们能缓存实例（即单例模式），而且借助 TypeScript 的 `@Injectable()` 装饰器和 `reflect-metadata`，它内部能自动读取到你的构造函数里写了什么类型，你甚至连 `['Storage']` 这种依赖名字都不需要手写了！)_
+_（注：真实的 InversifyJS 或 Angular 容器比这更强大，它们能缓存实例（即单例模式），而且借助 TypeScript 的 `@Injectable()` 装饰器和 `reflect-metadata`，它内部能自动读取到你的构造函数里写了什么类型，你甚至连 `['Storage']` 这种依赖名字都不需要手写了！)_
 
 ---
 

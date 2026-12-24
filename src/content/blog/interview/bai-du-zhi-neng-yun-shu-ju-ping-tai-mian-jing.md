@@ -2,7 +2,7 @@
 title: 百度智能云数据平台面经（OC）
 date: 2026-07-24 17:00:00
 link: bai-du-zhi-neng-yun-shu-ju-ping-tai-mian-jing
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 百度智能云数据平台前端面经，包含一面和二面，重点围绕 iframe 沙箱隔离、DataAgent 项目、SQL 适配、前端定制化 Agent、Sub-Agent、AI 辅助开发边界、表单校验分层、状态管理以及 Symbol 和 Symbol.for 的区别展开。
 tags:
   - 百度

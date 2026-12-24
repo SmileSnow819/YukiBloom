@@ -2,7 +2,7 @@
 title: 携程集团面经
 date: 2026-06-04 14:00:00
 link: xie-cheng-ji-tuan-mian-jing-2
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 携程前端面经。重点复盘：React Hooks 与 forwardRef 场景、CJS 与 ESM 的变量导出机制（值拷贝与动态引用）、Flex 布局核心（flex:1 vs auto）、CSS Animation 完全指南。
 tags:
   - 携程集团
@@ -214,7 +214,7 @@ animation: slideIn 2s ease-in-out 0.5s infinite alternate forwards running;
 
 1. **`animation-name`**：绑定的关键帧名称（如 `slideIn`）。
 2. **`animation-duration`**：持续时间（如 `2s`）。
-3. **`animation-timing-function`**：缓动曲线，决定速度节奏。常用 `linear` (匀速), `ease-in` (渐显加速), `cubic-bezier` (自定义贝塞尔曲线)。
+3. **`animation-timing-function`**：缓动曲线，决定速度节奏。常用 `linear` （匀速）, `ease-in` （渐显加速）, `cubic-bezier` （自定义贝塞尔曲线）。
 4. **`animation-delay`**：动画延迟多久开始（如 `0.5s`）。
 5. **`animation-iteration-count`**：播放次数，常用 `infinite`（无限循环）或具体数字。
 6. **`animation-direction`**：播放方向。

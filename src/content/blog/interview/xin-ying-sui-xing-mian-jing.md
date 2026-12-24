@@ -2,7 +2,7 @@
 title: 心影随形面经
 link: xin-ying-sui-xing-mian-jing
 date: 2025-12-10 17:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 心影随形前端一二面面经，一面考察事件循环和 Promise，二面考察官网设计、博客技术选型等问题。
 tags:
   - 心影随形

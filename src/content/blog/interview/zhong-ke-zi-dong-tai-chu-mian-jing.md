@@ -2,7 +2,7 @@
 title: 中科紫东太初面经（OC）
 date: 2026-07-16 14:15:00
 link: zhong-ke-zi-dong-tai-chu-mian-jing
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 中科紫东太初前端面经，包含 7 月 16 日一面、7 月 17 日二面和 7 月 21 日 HR 面，重点考察 React 打字机效果、箭头函数返回值、MCP Server、SDD/TDD、弱网优化、SSE/WebSocket 区别以及手撕第二大数字。
 tags:
   - 中科紫东太初

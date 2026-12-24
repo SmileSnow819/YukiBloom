@@ -2,7 +2,7 @@
 title: 蓝色光标面经
 link: lan-se-guang-biao-mian-jing
 date: 2025-12-11 17:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 蓝色光标前端一面面经，考察布局设计、性能优化、Vue 组件通信、防抖节流等内容，已收到 Offer。
 tags:
   - 蓝色光标

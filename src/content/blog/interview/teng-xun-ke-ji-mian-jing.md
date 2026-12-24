@@ -2,7 +2,7 @@
 title: 腾讯科技面经
 link: teng-xun-ke-ji-mian-jing
 date: 2025-12-18 19:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 腾讯科技前端一面面经，考察 OSI 七层、TCP/UDP、HTTP 状态码、跨域、虚拟滚动列表等内容，并有计算器和 token 校验代码题。
 tags:
   - 腾讯科技

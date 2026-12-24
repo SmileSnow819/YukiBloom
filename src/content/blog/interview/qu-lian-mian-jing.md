@@ -2,7 +2,7 @@
 title: 趣链面经
 link: qu-lian-mian-jing
 date: 2026-03-06 19:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 趣链前端一面面经，考察 MCP 服务器实现、JS 数据类型判断、CSS 垂直居中、Vue 计算属性、Git cherry-pick 等基础知识。
 tags:
   - 趣链

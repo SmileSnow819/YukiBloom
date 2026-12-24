@@ -3,7 +3,7 @@ title: yuki-agent-kit：把我喜欢的 AI 开发规范沉淀成可复用工具�
 link: yuki-agent-kit-ai-workflow-skills
 date: 2026-09-07 20:00:00
 description: 记录 yuki-agent-kit 的起因、设计思路和后续方向：把 Agent Note、项目规范、决策记录、Git Hooks 与常用 Skills 做成一套可以反复安装的 AI 开发工具箱。
-cover: /img/cover/project-yuki-agent-kit.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/project-yuki-agent-kit.webp
 tags:
   - AI
   - Agent

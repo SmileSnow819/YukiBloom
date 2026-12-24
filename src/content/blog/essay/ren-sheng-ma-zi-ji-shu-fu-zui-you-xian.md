@@ -3,7 +3,7 @@ title: 人生嘛，自己舒服最优先
 link: ren-sheng-ma-zi-ji-shu-fu-zui-you-xian
 date: 2026-04-18 17:51:35
 description: 2026.04.18随笔
-cover: /img/cover/blog6.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog6.webp
 tags:
   - 实习
   - 自我反思

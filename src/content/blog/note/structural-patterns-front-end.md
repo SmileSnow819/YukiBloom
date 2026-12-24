@@ -12,7 +12,7 @@ tags:
   - TypeScript
 categories:
   - 笔记
-cover: /img/cover/note6.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/note6.webp
 ---
 
 ## 结构型模式到底在解决什么？
@@ -21,7 +21,7 @@ cover: /img/cover/note6.webp
 
 它通常在以下这些场景出现：接口不兼容但又不能全盘重写；系统需要动态扩展功能但不想动核心；以及在“更细粒度、更高效率”之间做权衡时，想要一条更稳的路。
 
-**一句话总结** :把“怎么连接/拼装”这件事，和“怎么使用”分开。
+**一句话总结** ：把“怎么连接/拼装”这件事，和“怎么使用”分开。
 
 ---
 

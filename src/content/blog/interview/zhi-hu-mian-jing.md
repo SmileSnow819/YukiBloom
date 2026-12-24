@@ -2,7 +2,7 @@
 title: 知乎一面面经
 date: 2026-06-03 17:00:00
 link: zhi-hu-mian-jing
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 知乎前端一面面经。重点复盘：低代码表单联动、Intersection Observer 提前加载（正负 margin 的误区）、弱网快速滑动图片优化、箭头函数底层特性以及前端安全与 React 转义机制。
 tags:
   - 知乎
@@ -63,7 +63,7 @@ categories:
 
 配置表单时，我们不能直接写 `watch` 或 `useEffect`，只能在 JSON Schema 中通过特定的关键字（如 `dependencies` / `x-reactions`）来描述“谁依赖了谁”、“满足条件后干什么”。
 
-_场景：选择“部门(dept)”后，自动拉取该部门的“员工列表(users)”并回填下拉框。_
+_场景：选择“部门（dept）”后，自动拉取该部门的“员工列表（users）”并回填下拉框。_
 
 ```json
 {

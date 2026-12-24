@@ -3,7 +3,7 @@ title: 出去玩了圈，大城市真的好累
 link: chu-qu-wan-le-quan-da-cheng-shi-zhen-de-hao-lei
 date: "2026-10-28"
 description: 请了两天假，退掉折磨人的房子，去合肥找朋友玩。离开北京上海的生活节奏之后，也开始重新思考住房、实习和毕业后想要的生活。
-cover: /img/cover/blog11.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog11.webp
 tags:
   - 实习
   - 生活记录

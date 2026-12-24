@@ -2,7 +2,7 @@
 title: 百度直播前端面经
 date: 2026-06-15 17:00:00
 link: bai-du-zhi-bo-qian-duan-mian-jing
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 百度直播前端一面面经，八股密度较高，考察浏览器缓存、事件循环、同源策略、HTTP 发展历史、this 指向、闭包、Promise、Vue 3、SSE、React Hooks、Fiber 和双缓存树，并手撕可重试函数与无重复字符的最长子串。
 tags:
   - 百度

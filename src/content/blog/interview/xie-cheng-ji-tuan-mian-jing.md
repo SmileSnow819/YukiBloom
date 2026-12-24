@@ -2,7 +2,7 @@
 title: 携程集团面经
 link: xie-cheng-ji-tuan-mian-jing
 date: 2026-02-10 17:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 携程集团前端一面面经，考察 MCP 服务器、国际化 i18n、无限滚动、React 渲染优化等，手撕均匀递增数组缺失数（二分）。
 tags:
   - 携程集团

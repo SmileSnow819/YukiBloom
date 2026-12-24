@@ -2,7 +2,7 @@
 title: 快手主站增长前端一面面经
 date: 2026-07-30 16:00:00
 link: kuai-shou-zeng-zhang-qian-duan-yi-mian
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 快手主站增长前端一面面经，重点围绕 AI 研发工作流、Codebase Index、MCP 与 Skill、OpenSpec、Browser Agent 自测、前端业务项目和工程判断展开。
 tags:
   - 快手

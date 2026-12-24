@@ -2,7 +2,7 @@
 title: 小红书 AI 应用开发工程师面经
 date: 2026-06-18 16:00:00
 link: xiao-hong-shu-ai-ying-yong-kai-fa-gong-cheng-shi-mian-jing
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 小红书 AI 应用开发工程师面经，重点复盘 MCP 与传统 API 的区别、Skill 和 MCP 的边界、Sub-Agent 隔离机制、AI 应用工程师定位，以及如何用数据表达项目价值。
 tags:
   - 小红书

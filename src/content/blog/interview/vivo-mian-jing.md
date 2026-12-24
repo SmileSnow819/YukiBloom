@@ -2,7 +2,7 @@
 title: VIVO面经
 link: vivo-mian-jing
 date: 2026-03-12 15:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: VIVO 前端一面面经，深度考察 AST 静态分析、Git Hash 增量设计、MCP 组件文档库、AI Code Review 质量保障等 AI 工程化方向。
 tags:
   - VIVO

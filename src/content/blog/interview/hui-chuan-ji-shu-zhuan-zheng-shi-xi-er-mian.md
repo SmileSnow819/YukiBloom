@@ -2,7 +2,7 @@
 title: 汇川技术转正实习二面面经
 date: 2026-09-20 14:30:00
 link: hui-chuan-ji-shu-zhuan-zheng-shi-xi-er-mian
-cover: /img/cover/blog10.png
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/blog10.webp
 description: 汇川技术转正实习二面面经，重点围绕 Data Agent 业务落地、Text-to-SQL 语义层、AI Coding 工作流、传统 CRUD 与 Agent 开发差异以及全栈工程师能力展开。
 tags:
   - 汇川技术

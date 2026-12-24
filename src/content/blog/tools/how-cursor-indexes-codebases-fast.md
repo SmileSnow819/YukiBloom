@@ -12,7 +12,7 @@ tags:
   - AI IDE
 categories:
   - 转载
-cover: /img/cover/tools.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/tools.webp
 ---
 
 > 转载译文说明：本文翻译整理自 Engineer's Codex 的文章 [How Cursor Indexes Codebases Fast](https://read.engineerscodex.com/p/how-cursor-indexes-codebases-fast)，原文发布于 2025-05-10。本文仅作学习记录与技术复盘。

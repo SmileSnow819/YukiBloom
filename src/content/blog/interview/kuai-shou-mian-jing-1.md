@@ -2,7 +2,7 @@
 title: 快手面经
 link: kuai-shou-mian-jing-1
 date: 2026-03-05 14:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 快手前端一面面经，考察 AST 静态分析、AI Code Review、IntersectionObserver、骨架屏懒加载设计，手撕数组合并去重排序，已收到 Offer。
 tags:
   - 快手

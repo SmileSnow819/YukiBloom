@@ -2,7 +2,7 @@
 title: 哔哩哔哩公益前端面经
 date: 2026-07-31 14:00:00
 link: bi-li-bi-li-gong-yi-qian-duan-mian-jing
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 哔哩哔哩公益前端面经，重点复盘浏览器同源策略、跨域与 CORS 白名单、Cookie 场景、JS 原型链、闭包、防抖节流、虚拟 DOM、Vue 3 响应式原理以及 Nuxt 4 生命周期。
 tags:
   - 哔哩哔哩

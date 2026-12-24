@@ -12,7 +12,7 @@ tags:
   - 渲染架构
 categories:
   - 笔记
-cover: /img/cover/note4.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/note4.webp
 ---
 
 ## 1. 为什么会触发水合错误？（底层细节）
@@ -35,13 +35,13 @@ SSR 的流程是两步走的。第一步：服务端（Node.js）把 Vue/React �
 
 在构建高性能 Web 应用时，为了保证首屏极速加载，必须重度依赖 SSR，这就要求我们在架构设计上主动规避水合问题。
 
-### 解法一：同构数据预取 (Isomorphic Data Fetching)
+### 解法一：同构数据预取 （Isomorphic Data Fetching）
 
 - **解决的问题**：“状态非同构”导致的不匹配。
 - **原则**：代码在服务端和客户端都能跑。
 - **链路**：服务端请求数据并渲染 HTML，同时将数据序列化并注入到 HTML 底部的 `<script id="__DATA__">` 标签里。客户端接手后，直接从该标签里“脱水（Dehydrate）”出数据，确保两端数据源绝对一致。
 
-### 解法二：按需挂载 (Client-Only / On-Demand Mounting)
+### 解法二：按需挂载 （Client-Only / On-Demand Mounting）
 
 - **解决的问题**：“宿主环境不同”或“非确定性输出”导致的不匹配。
 - **链路**：对于强依赖浏览器 API（如 CSS 3D 参数、IntersectionObserver）的组件，使用 `<ClientOnly>` 包裹，或者在 `onMounted` 钩子中执行渲染。服务端渲染时仅显示骨架屏，客户端水合完成后再挂载真实组件。
@@ -50,10 +50,10 @@ SSR 的流程是两步走的。第一步：服务端（Node.js）把 Vue/React �
 
 ## 3. 开发 / Prod 环境遇到报错的应对策略
 
-- **开发环境 (Dev)**：
+- **开发环境 （Dev）**：
   - **现象**：控制台打印明确的红色警告（Hydration node mismatch...），指出具体的期望节点与实际节点。
   - **排查**：定位组件，检查是否误用了 window/document 或数据状态前后端不一致。
-- **生产环境 (Prod)**：
+- **生产环境 （Prod）**：
   - **现象**：为了性能，Vue/React 会移除警告。如果发生不匹配，它会默默执行“**放弃水合（Bailout）**”，销毁服务端 DOM 并重新渲染。
   - **后果**：出现页面闪烁（FOUC），SSR 优势丧失，转换为普通的 SPA。
   - **监控**：通常需借助 Sentry 捕获异常，或利用 Lighthouse 分析 TTI 是否异常偏高。
@@ -73,7 +73,7 @@ SSR 的流程是两步走的。第一步：服务端（Node.js）把 Vue/React �
 - **FCP (First Contentful Paint)**：内容首次绘制。SSR 极大提升了该指标，让用户更快“看到”页面。
 - **TTI (Time to Interactive)**：可交互时间。这就是水合完成的时间点。如果 JS 包过大或水合报错，TTI 会被严重拖慢。
 
-### C. Serverless 冷启动 (Cold Start)
+### C. Serverless 冷启动 （Cold Start）
 
 - SSR 应用部署在云函数时，冷启动（加载环境及解析代码）会带来数百毫秒延迟。
 - **策略**：配合骨架屏与边缘计算，或者在冷启动期间提供自动兜底链路，保护前端用户体验。

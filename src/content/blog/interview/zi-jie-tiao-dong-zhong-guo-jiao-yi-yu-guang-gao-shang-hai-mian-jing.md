@@ -2,7 +2,7 @@
 title: 字节跳动_中国交易与广告(上海)面经
 date: 2026-05-12 19:00:00
 link: zi-jie-tiao-dong-zhong-guo-jiao-yi-yu-guang-gao-shang-hai-mian-jing
-cover: /img/cover/bytedance.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/bytedance.webp
 description: 字节跳动_中国交易与广告（上海）前端面经，围绕 DataAgent 项目、MCP/Agent/Skill/RAG、JS 基础、React 数据更新与性能优化、并发调度手撕题展开。
 tags:
   - 字节跳动
@@ -15,7 +15,7 @@ categories:
   - 面经
 ---
 
-## 字节跳动\_中国交易与广告(上海)
+## 字节跳动\_中国交易与广告（上海）
 
 ### 面试时间
 

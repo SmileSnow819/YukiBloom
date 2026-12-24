@@ -11,7 +11,7 @@ tags:
   - ES6
 categories:
   - 转载
-cover: /img/cover/tools.webp
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/tools.webp
 ---
 
 > 授权转载说明：本文转载整理自掘金文章 [JavaScript 面试题详解（基础+进阶）](https://juejin.cn/post/6844903832212733960)，作者 Coderfei。原文说明内容来自 yck 大佬的掘金小册《前端面试之道》相关知识整理。本文根据你提供的授权文本做 Markdown 排版、代码块整理和出处补充。

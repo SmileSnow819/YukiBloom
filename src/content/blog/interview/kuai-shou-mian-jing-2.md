@@ -2,7 +2,7 @@
 title: 快手面经（二）
 link: kuai-shou-mian-jing-2
 date: 2026-03-09 15:00:00
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 快手前端一面面经（第二次），考察 AI 对话打字机效果、React useEffect、React.memo vs useMemo 等，面试官分享前端热点方向建议，已收到 Offer。
 tags:
   - 快手

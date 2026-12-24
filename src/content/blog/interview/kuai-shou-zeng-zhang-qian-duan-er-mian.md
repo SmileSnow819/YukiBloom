@@ -2,7 +2,7 @@
 title: 快手增长前端二面面经
 date: 2026-08-07 19:00:00
 link: kuai-shou-zeng-zhang-qian-duan-er-mian
-cover: /img/cover/interview.jpg
+cover: https://yukibloom-1379189818.cos.ap-hongkong.myqcloud.com/blog/cover/interview.webp
 description: 快手增长前端二面面经，重点围绕 SDD/TDD 全链路 AI 研发、组件库 Skill、Codebase Index、Data Agent、沙箱隔离、ECharts 渲染以及 zip 本地预览场景题展开。
 tags:
   - 快手
