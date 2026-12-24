@@ -581,15 +581,14 @@ comment:
 # =============================================================================
 # Analytics (Umami)
 # =============================================================================
-# id: Umami 网站 ID
-# endpoint: Umami 服务器地址
-# enabled: 是否启用统计
+# 优先通过环境变量（.env / Vercel Environment Variables）配置，避免在仓库中硬编码：
+#   UMAMI_WEBSITE_ID: Umami 网站 ID
+#   UMAMI_ENDPOINT: Umami 服务地址（如 https://umami.example.com）
+#   UMAMI_DOMAINS: 允许上报的域名白名单，英文逗号分隔（可选）
 # -----------------------------------------------------------------------------
 analytics:
   umami:
-    enabled: true
-    id: your-umami-id
-    endpoint: https://stats.example.com
+    enabled: false
 
 # =============================================================================
 # SEO Configuration

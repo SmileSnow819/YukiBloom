@@ -44,14 +44,19 @@ const yamlConfig = loadConfigForAstro();
 
 // Bundle analysis mode: ANALYZE=true pnpm build
 // Use loadEnv to read .env file (astro.config.mjs runs before Vite loads .env)
-const { ANALYZE } = loadEnv(process.env.NODE_ENV || 'production', process.cwd(), '');
-const isAnalyze = ANALYZE === 'true';
-// Get Umami analytics config from YAML
+const env = loadEnv(process.env.NODE_ENV || 'production', process.cwd(), '');
+const isAnalyze = env.ANALYZE === 'true';
+
+// Umami analytics: prefer environment variables (.env / Vercel), fall back to site.yaml
 const umamiConfig = yamlConfig.analytics?.umami;
-const umamiEnabled = umamiConfig?.enabled ?? false;
-const umamiId = umamiConfig?.id;
-// Normalize endpoint URL to remove trailing slashes
-const umamiEndpoint = normalizeUrl(umamiConfig?.endpoint);
+const umamiId = env.UMAMI_WEBSITE_ID || process.env.UMAMI_WEBSITE_ID || (umamiConfig?.enabled ? umamiConfig.id : undefined);
+const umamiEndpoint = normalizeUrl(env.UMAMI_ENDPOINT || process.env.UMAMI_ENDPOINT || umamiConfig?.endpoint);
+const umamiDomainsRaw = env.UMAMI_DOMAINS || process.env.UMAMI_DOMAINS || '';
+const umamiDomains = umamiDomainsRaw
+  .split(',')
+  .map((domain) => domain.trim())
+  .filter(Boolean);
+const umamiEnabled = Boolean(umamiId && umamiEndpoint);
 
 // Get robots.txt config from YAML
 const robotsConfig = yamlConfig.seo?.robots;
@@ -198,13 +203,14 @@ export default defineConfig({
         ri: ['*'],
       },
     }),
-    // Umami analytics - configured via config/site.yaml
-    ...(umamiEnabled && umamiId
+    // Umami analytics - configured via .env (UMAMI_WEBSITE_ID / UMAMI_ENDPOINT) or config/site.yaml
+    ...(umamiEnabled
       ? [
           umami({
             id: umamiId,
             endpointUrl: umamiEndpoint,
             hostUrl: umamiEndpoint,
+            ...(umamiDomains.length > 0 ? { domains: umamiDomains } : {}),
           }),
         ]
       : []),
